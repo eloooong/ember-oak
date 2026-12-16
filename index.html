@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember &amp; Oak | Coffee House, Roastery &amp; Bakery in Kapitolyo</title>
+  <meta name="description" content="Explore Philippine coffee, iced tablea mocha and fresh pan de sal at Ember &amp; Oak. See the menu, prices and opening hours in Kapitolyo, Pasig City.">
+  <meta name="theme-color" content="#120D0A">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ember &amp; Oak | Coffee House, Roastery &amp; Bakery in Kapitolyo">
+  <meta property="og:description" content="Roasted on site, baked before sunrise, and room to stay in Kapitolyo, Pasig City.">
+  <meta property="og:site_name" content="Ember &amp; Oak">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A warm, plant-filled café interior with wooden tables at Ember &amp; Oak.">
+  <meta property="og:locale" content="en_PH">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ember &amp; Oak | Coffee House, Roastery &amp; Bakery in Kapitolyo">
+  <meta name="twitter:description" content="Roasted on site, baked before sunrise, and room to stay in Kapitolyo, Pasig City.">
+  <meta name="twitter:image" content="assets/og.jpg">
+  <meta name="twitter:image:alt" content="A warm, plant-filled café interior with wooden tables at Ember &amp; Oak.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/fraunces-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/glace/cones/latte.webp" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "Ember & Oak",
+      "description": "A small coffee house, roastery, and bakery on Capitol Hills Drive in Kapitolyo, Pasig City.",
+      "image": "assets/og.jpg",
+      "email": "hello@emberandoak.example",
+      "telephone": "+63-917-123-4567",
+      "priceRange": "₱120–₱650",
+      "currenciesAccepted": "PHP",
+      "servesCuisine": ["Coffee", "Pastries"],
+      "founder": [
+        { "@type": "Person", "name": "Mara Voss" },
+        { "@type": "Person", "name": "Ellis Voss" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "12 Capitol Hills Drive, Kapitolyo",
+        "addressLocality": "Pasig City",
+        "addressCountry": "PH"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "07:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday"],
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C13.2 9.6 14.4 10.8 24 12 14.4 13.2 13.2 14.4 12 24 10.8 14.4 9.6 13.2 0 12 9.6 10.8 10.8 9.6 12 0Z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 8h20M8 16h14"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><path d="M2 20h20M7 16a5 5 0 0 1 10 0M1 16h3m16 0h3M2.5 10.5l2.6 1.5m13.8 0 2.6-1.5M6.5 6.5 8 9m8 0 1.5-2.5M12 3v4"/></symbol>
+    </defs>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap masthead">
+      <a class="brand" href="#top"><img src="assets/wordmark.svg" alt="Ember &amp; Oak" width="1119" height="256"></a>
+      <nav id="navigation" class="nav" aria-label="Main">
+        <a href="#story">Our story</a>
+        <a href="#coffee">Coffee</a>
+        <a href="#bakery">Bakery</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <div class="header-tools">
+        <span class="open-status"><span id="open-status-text">Open daily</span></span>
+        <a class="btn outline" href="#visit">Visit us <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+        <button class="nav-toggle js-only" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation">
+          <svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-menu"/></svg><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="top" class="hero" data-drink="latte" aria-label="Ember and Oak coffee house, iced drinks">
+      <div class="aurora" aria-hidden="true"></div>
+      <div class="wrap stage">
+        <div class="hero-copy">
+          <p class="eyebrow collection"><span></span>The iced collection</p>
+          <h1 id="drink-name">Iced <em>Latte</em></h1>
+        </div>
+        <div class="art" aria-hidden="true">
+          <div class="orbit"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg></div>
+          <div class="orbit orbit-two"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg></div>
+          <div class="dust">
+            <span><img src="assets/glace/particles/bean.webp" width="320" height="320" alt=""></span>
+            <span><img src="assets/glace/particles/bean.webp" width="320" height="320" alt=""></span>
+            <span><img src="assets/glace/particles/bean.webp" width="320" height="320" alt=""></span>
+            <span><img src="assets/glace/particles/bean.webp" width="320" height="320" alt=""></span>
+            <span><img src="assets/glace/particles/bean.webp" width="320" height="320" alt=""></span>
+            <span><img src="assets/glace/particles/bean.webp" width="320" height="320" alt=""></span>
+            <span><img src="assets/glace/particles/bean.webp" width="320" height="320" alt=""></span>
+          </div>
+          <div class="cups">
+            <img class="cup current" data-cup="latte" data-ingredient="bean"
+              src="assets/glace/cones/latte.webp" alt="" width="720" height="960" fetchpriority="high">
+            <img class="cup" data-cup="chocolate" data-ingredient="chunk"
+              src="assets/glace/cones/chocolate.webp" alt="" width="720" height="960" fetchpriority="low">
+            <img class="cup" data-cup="matcha" data-ingredient="leaf"
+              src="assets/glace/cones/matcha.webp" alt="" width="720" height="960" fetchpriority="low">
+            <img class="cup" data-cup="tea" data-ingredient="lemon"
+              src="assets/glace/cones/tea.webp" alt="" width="720" height="960" fetchpriority="low">
+          </div>
+          <svg class="seal" viewBox="0 0 130 130">
+            <defs><path id="seal-ring" d="M65 65m-49 0a49 49 0 1 1 98 0a49 49 0 1 1 -98 0"/></defs>
+            <text><textPath href="#seal-ring" textLength="306">KAPITOLYO, PASIG  ✦  EST. 2016  ✦  </textPath></text>
+            <g fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round">
+              <circle cx="65" cy="65" r="39" stroke-width=".75"/>
+              <path d="M42 77h46m-38 6h30m-34-6a19 19 0 0 1 38 0M65 39v12m-21-4 7 9m35-9-7 9M37 60l7 4m49-4-7 4M54 42l3 9m19-9-3 9m-35 1 9 7m45-7-9 7"/>
+            </g>
+          </svg>
+        </div>
+        <div class="details">
+          <p class="description">Double espresso and cold milk over ice, with a soft finish of whipped cream.</p>
+          <div class="hero-action">
+            <a class="btn primary" href="#coffee">Explore menu <svg class="icon se" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+            <span class="cost">₱180</span>
+          </div>
+        </div>
+        <div class="controls js-only" role="group" aria-label="Choose a drink">
+          <button class="round prev" aria-label="Previous drink"><svg class="icon left" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
+          <button class="round next" aria-label="Next drink"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
+          <div class="count" aria-hidden="true"><span>01</span><i></i>04</div>
+          <div class="choices">
+            <button data-drink-thumb="latte" aria-pressed="true" aria-label="Show iced latte"
+              data-first="Iced" data-last="Latte" data-copy="Double espresso and cold milk over ice, with a soft finish of whipped cream.">
+              <img src="assets/glace/cones/latte.webp" alt="" width="720" height="960">
+            </button>
+            <button data-drink-thumb="chocolate" aria-pressed="false" aria-label="Show tablea mocha"
+              data-first="Tablea" data-last="Mocha" data-copy="Rich Philippine tablea, espresso and cold milk, finished with shaved chocolate.">
+              <img src="assets/glace/cones/chocolate.webp" alt="" width="720" height="960">
+            </button>
+            <button data-drink-thumb="matcha" aria-pressed="false" aria-label="Show iced matcha"
+              data-first="Iced" data-last="Matcha" data-copy="Ceremonial matcha whisked until smooth, layered with milk and poured over ice.">
+              <img src="assets/glace/cones/matcha.webp" alt="" width="720" height="960">
+            </button>
+            <button data-drink-thumb="tea" aria-pressed="false" aria-label="Show calamansi iced tea"
+              data-first="Calamansi" data-last="Iced Tea" data-copy="Cold-steeped black tea with a squeeze of calamansi and a slice of citrus.">
+              <img src="assets/glace/cones/tea.webp" alt="" width="720" height="960">
+            </button>
+          </div>
+        </div>
+        <a class="scroll-link" href="#story">Scroll <svg class="icon down" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+        <p id="announce" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+      </div>
+    </section>
+    <div class="ticker">
+      <div class="ticker-track">
+        <ul><li>Roasted in Kapitolyo</li><li>Baked at dawn</li><li>Philippine coffee</li><li>Open seven days</li></ul>
+      </div>
+      <button class="pause js-only" aria-label="Pause scrolling text" aria-pressed="false"></button>
+    </div>
+
+    <section id="story" class="story section" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="story-spread">
+          <div class="story-copy" data-reveal>
+            <p class="eyebrow">01 &nbsp; / &nbsp; Our story</p>
+            <h2 id="story-title">A corner of <em>Kapitolyo.</em></h2>
+            <p>In 2016, Mara and Ellis Voss turned a forty-year-old hardware store into a coffee house. They kept the shelves, the counter and the big windows facing the street.</p>
+            <p>By sunrise, there’s bread in the oven. On Tuesdays and Fridays, you can hear the roaster turning in the back.</p>
+            <dl class="facts">
+              <div><dt>Est.</dt><dd>2016</dd></div>
+              <div><dt>Window seats</dt><dd>12</dd></div>
+              <div><dt>Roasts a week</dt><dd>2</dd></div>
+            </dl>
+          </div>
+          <div class="story-photos">
+            <figure data-reveal="image">
+              <div class="frame"><img data-parallax=".04" src="assets/story-roasting-1200.webp" alt="Coffee beans cooling beneath the drum roaster." width="1200" height="800" loading="lazy"></div>
+              <figcaption>Tuesday’s roast, cooling.</figcaption>
+            </figure>
+            <figure data-reveal="image">
+              <div class="frame"><img src="assets/story-pour-720.webp" alt="A barista pouring water over a filter at the bar." width="720" height="960" loading="lazy"></div>
+              <figcaption>The slow pour.</figcaption>
+            </figure>
+          </div>
+        </div>
+        <blockquote class="pull-quote" data-reveal>
+          <svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg>
+          <p>“We wanted a plain room, good coffee, and tables people can <em>stay at.</em>”</p>
+          <footer>Mara Voss, co-owner</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="menu section paper" id="coffee" aria-labelledby="coffee-title">
+      <div class="wrap">
+        <div class="spread-heading" data-reveal>
+          <div><p class="eyebrow">02 &nbsp; / &nbsp; Coffee</p>
+            <h2 id="coffee-title"><span lang="fil">Kape,</span> <em>mostly.</em></h2>
+          </div>
+          <p>Barako, Sagada and Kalinga beans, roasted in the back room. Oat milk and whole milk available. Decaf from noon.</p>
+        </div>
+        <div class="menu-board">
+          <figure class="menu-photo" data-reveal="image">
+            <div class="frame">
+              <img src="assets/menu-barista-700.webp" srcset="assets/menu-barista-700.webp 700w, assets/menu-barista-1000.webp 1000w" sizes="(max-width: 760px) 90vw, 32vw" data-parallax=".05" alt="A barista pouring latte art into a small cup." width="1000" height="1250" loading="lazy">
+              <div class="preview" aria-hidden="true"></div>
+            </div>
+            <figcaption>Behind the bar.</figcaption>
+          </figure>
+          <div class="menu-lists" data-reveal>
+            <div><h3>Espresso</h3>
+              <ul class="price-list">
+                <li><span>Espresso</span><span class="price">₱120</span></li>
+                <li><span>Cortado</span><span class="price">₱140</span></li>
+                <li><span>Flat white</span><span class="price">₱160</span></li>
+                <li><span>Spanish latte, iced</span><span class="price">₱180</span></li>
+                <li data-product="chocolate"><span>Tablea mocha</span><span class="price">₱180</span></li>
+              </ul>
+            </div>
+            <div><h3>Filter &amp; cold</h3>
+              <ul class="price-list">
+                <li><span>Barako, batch brew</span><span class="price">₱130</span></li>
+                <li><span>Sagada pour-over</span><span class="price">₱190</span></li>
+                <li><span>Cold brew</span><span class="price">₱170</span></li>
+                <li data-product="latte"><span>Iced latte</span><span class="price">₱180</span></li>
+                <li data-product="matcha"><span>Iced matcha</span><span class="price">₱190</span></li>
+                <li><span>Ube latte, iced</span><span class="price">₱190</span></li>
+                <li data-product="tea"><span>Calamansi iced tea</span><span class="price">₱150</span></li>
+              </ul>
+            </div>
+            <div class="beans-note">
+              <h3>Beans to take home</h3>
+              <p>Sagada or Barako, whole bean or ground in store.</p>
+              <strong>12 oz &nbsp; / &nbsp; ₱650</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bakery" id="bakery" aria-labelledby="bakery-title">
+      <figure class="bakery-photo frame" data-reveal="image">
+        <img src="assets/ph-pan-desal-1400.webp" data-parallax=".045" width="1400" height="932" alt="Golden pan de sal rolls nestled together in a cloth-lined basket." loading="lazy">
+        <figcaption><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sun"/></svg> First batch &nbsp; / &nbsp; 7:15 am</figcaption>
+      </figure>
+      <div class="bakery-copy section" data-reveal>
+        <p class="eyebrow">03 &nbsp; / &nbsp; The bakery</p>
+        <h2 id="bakery-title">Still <em>warm.</em></h2>
+        <p>We mix the dough the night before and bake in small batches. Come early for a slice of walnut loaf.</p>
+        <ul class="bake-list">
+          <li><span>Pan de sal, basket</span><span class="price">₱120</span></li>
+          <li><span>Oat scone</span><span class="price">₱150</span></li>
+          <li><span>Morning bun</span><span class="price">₱170</span></li>
+          <li><span>Walnut loaf, slice</span><span class="price">₱180</span></li>
+        </ul>
+        <ol class="bake-timeline" aria-label="Morning bake times">
+          <li><time datetime="05:30">5:30</time>Ovens on</li>
+          <li><time datetime="07:15">7:15</time>Pan de sal</li>
+          <li><time datetime="08:00">8:00</time>Weekend opening</li>
+        </ol>
+      </div>
+    </section>
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="spread-heading" data-reveal>
+          <div>
+            <p class="eyebrow">04 &nbsp; / &nbsp; The gallery</p>
+            <h2 id="gallery-title">A few <em>mornings.</em></h2>
+          </div>
+          <p>The front room, the first espresso and a look inside the pastry case, all before nine.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure data-reveal="image">
+            <a class="gallery-open frame" href="assets/ph-baguio-cafe-1000.webp" aria-label="Enlarge photo 1, Inside, before the rush.">
+              <img data-parallax="0.03" src="assets/ph-baguio-cafe-1000.webp" width="1000" height="1250" alt="Sunlit café seating next to an arched doorway." loading="lazy">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>
+            </a>
+            <figcaption><span>01</span>Inside, before the rush.</figcaption>
+          </figure>
+          <figure data-reveal="image">
+            <a class="gallery-open frame" href="assets/ph-ube-cookie-800.webp" aria-label="Enlarge photo 2, Ube, still warm.">
+              <img data-parallax="0.08" src="assets/ph-ube-cookie-800.webp" width="800" height="1067" alt="Purple ube cookie on a ceramic plate." loading="lazy">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>
+            </a>
+            <figcaption><span>02</span>Ube, still warm.</figcaption>
+          </figure>
+          <figure data-reveal="image">
+            <a class="gallery-open frame" href="assets/gallery-espresso-900.webp" aria-label="Enlarge photo 3, The first shot.">
+              <img data-parallax="0.05" src="assets/gallery-espresso-900.webp" width="900" height="900" alt="Espresso pouring from a portafilter." loading="lazy">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>
+            </a>
+            <figcaption><span>03</span>The first shot.</figcaption>
+          </figure>
+          <figure data-reveal="image">
+            <a class="gallery-open frame" href="assets/gallery-pastry-1400.webp" aria-label="Enlarge photo 4, The morning selection.">
+              <img data-parallax="0.1" src="assets/gallery-pastry-1400.webp" width="1400" height="933" alt="Buns, croissants and loaves in the pastry case." loading="lazy">
+              <svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg>
+            </a>
+            <figcaption><span>04</span>The morning selection.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section paper" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit-grid">
+        <div class="visit-copy" data-reveal>
+          <p class="eyebrow">05 &nbsp; / &nbsp; Visit us</p>
+          <h2 id="visit-title">Come <em>sit down.</em></h2>
+          <address>12 Capitol Hills Drive<br>Kapitolyo, Pasig City</address>
+          <p>Two blocks from Kapitolyo Park. Bike parking out front and motorcycle parking inside the gate.</p>
+          <dl class="visit-hours">
+            <div><dt>Monday–Friday</dt><dd>7 am – 6 pm</dd></div>
+            <div><dt>Saturday–Sunday</dt><dd>8 am – 4 pm</dd></div>
+          </dl>
+          <div class="visit-contact">
+            <a href="mailto:hello@emberandoak.example">hello@emberandoak.example</a>
+            <a href="tel:+639171234567">0917 123 4567</a>
+          </div>
+          <div class="visit-actions">
+            <a class="btn" href="https://maps.google.com/?q=12+Capitol+Hills+Drive,+Kapitolyo,+Pasig+City" target="_blank" rel="noopener">Get directions <svg class="icon ne" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+            <button class="map-toggle js-only" aria-controls="map" aria-expanded="false">Show map</button>
+          </div>
+        </div>
+        <div class="location" data-reveal="image">
+          <figure>
+            <div class="frame"><img src="assets/ph-jeepney-800.webp" srcset="assets/ph-jeepney-800.webp 800w, assets/ph-jeepney-1100.webp 1100w" sizes="(max-width: 760px) 90vw, 44vw" data-parallax=".04" width="1100" height="1467" alt="A silver jeepney passing a leafy street in Metro Manila." loading="lazy"></div>
+            <figcaption>Outside, mid-morning.</figcaption>
+          </figure>
+          <div id="map" hidden>
+            <p>12 Capitol Hills Drive, Kapitolyo, Pasig City</p>
+            <p class="map-offline" hidden>Map unavailable offline. The café is two blocks from Kapitolyo Park, with a side entrance on East Capitol Drive.</p>
+            <iframe title="Map of Capitol Hills Drive, Kapitolyo" data-src="https://www.google.com/maps?q=12+Capitol+Hills+Drive,+Kapitolyo,+Pasig+City&amp;z=16&amp;output=embed" referrerpolicy="no-referrer" allowfullscreen></iframe>
+            <a href="https://maps.google.com/?q=12+Capitol+Hills+Drive,+Kapitolyo,+Pasig+City" target="_blank" rel="noopener">Open in Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <p><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-sun"/></svg> Kapitolyo, Pasig <span id="local-time"></span></p>
+        <nav aria-label="Footer">
+          <a href="#story">Our story</a><a href="#coffee">Coffee</a><a href="#bakery">Bakery</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a>
+        </nav>
+        <a class="back" href="#main">Back to top <svg class="icon up" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+      </div>
+      <img class="signature" src="assets/wordmark.svg" width="1119" height="256" alt="Ember &amp; Oak" loading="lazy">
+      <div class="footer-row fine">
+        <p>© 2026 Ember &amp; Oak Coffee House</p>
+        <p>Concept café · Fictional business details</p>
+        <a href="CREDITS.md">Photography &amp; credits ↗</a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="lightbox" aria-labelledby="lightbox-caption">
+    <button class="round close" aria-label="Close photo viewer" autofocus><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+    <figure>
+      <img id="lightbox-img" src="assets/ph-baguio-cafe-1000.webp" loading="lazy" alt="">
+      <figcaption id="lightbox-caption" aria-live="polite"></figcaption>
+    </figure>
+    <button class="round prev" aria-label="Previous photo"><svg class="icon left" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
+    <button class="round next" aria-label="Next photo"><svg class="icon " aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></button>
+  </dialog>
+</body>
+</html>
